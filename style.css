@@ -1,0 +1,202 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  min-height: 100vh;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  padding: 20px;
+  text-align: center;
+  display: flex;
+  justify-content: center; /* horizontal */
+  align-items: center;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+h2 {
+  text-align: center;
+  position: top;
+  justify-content: center;
+  align-items: center;
+  height: 10%;
+  width: 100%;
+  font-size: 2rem;
+}
+
+#voice-select {
+  text-align: center;
+  position: top;
+  justify-content: center;
+  align-items: center;
+  height: 10%;
+  width: 100%;
+  font-size: 2rem;
+  background: #312e81;
+  color: white;
+  border: none;
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+}
+
+#text-input {
+  text-align: center;
+  position: top;
+  margin:
+    100px 100px,
+    auto,
+    auto;
+  /* margin-top: 20px; */
+  justify-content: center; /* horizontal */
+  align-items: center;
+  height: 100%;
+  width: 100%;
+  font-size: 2rem;
+}
+
+textarea {
+  width: 100%;
+  min-height: 140px;
+  overflow: hidden;
+  resize: none;
+  border: none;
+  outline: none;
+  border-radius: 15px;
+  padding: 15px;
+  font-size: 16px;
+  line-height: 1.6;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+textarea::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Horizontal Voice Section */
+.voice-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.voice-row label {
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.voice-row select {
+  flex: 1;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+}
+
+/* Horizontal Buttons */
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.actions button {
+  flex: 1;
+}
+
+button {
+  border: none;
+  padding: 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+#speak-button {
+  background: #10b981;
+}
+
+#start-recognition {
+  background: #3b82f6;
+}
+
+#stop-recognition {
+  background: #ef4444;
+}
+
+hr {
+  margin: 25px 0;
+  border: none;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+h3 {
+  text-align: center;
+  position: top;
+  justify-content: center;
+  align-items: center;
+  height: 10%;
+  width: 100%;
+  font-size: 2rem;
+}
+
+#output-text {
+  min-height: 120px;
+  padding: 15px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  line-height: 1.7;
+  word-break: break-word;
+  color: white;
+  height: 10%;
+  width: 100%;
+  font-size: 2rem;
+  text-align: center;
+  margin:
+    100px 100px,
+    auto,
+    auto;
+  /* margin-top: 20px; */
+  justify-content: center; /* horizontal */
+  align-items: center;
+  height: 100%;
+  width: 100%;
+  font-size: 2rem;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .voice-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .voice-row select,
+  .actions button {
+    width: 100%;
+  }
+}

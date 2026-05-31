@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI-Voice</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h2>Text To Speech & Speech Recognition</h2>
+    <textarea id="text-input" placeholder="Enter text here..."></textarea>
+
+    <br />
+    <label>Select Voice:</label>
+    <select id="voice-select"></select>
+    <button id="speak-button">🔊 Speak</button>
+    <hr />
+
+    <button id="start-recognition">🎤 Start Recognition</button>
+    <button id="stop-recognition" disabled>⏹ Stop Recognition</button>
+    <h3>Recognized Text:</h3>
+    <div id="output-text" placeholder="Output text here..."></div>
+  </body>
+  <script src="script.js" defer></script>
+</html>
